@@ -1,0 +1,9 @@
+Add these files to this assets folder, using exactly these names:
+
+logo.png         The real DISTYNKT logo (wine on transparent or ivory). Used in the header, footer and hero.
+hero.mp4         The logo build animation. Plays inside the arch on the home page.
+favicon.png      A square icon, 512 x 512, for the browser tab.
+share.jpg        1200 x 630 image shown when the site is shared on WhatsApp, LinkedIn and so on.
+reels/reel-1.mp4 Concept reels for the Work page. reel-2.mp4 and reel-3.mp4 too.
+
+Until a file is added, the site shows a soft placeholder instead.
